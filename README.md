@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" alt="Code, create, innovate. Agustin Russo Letelier, full-stack engineer, Nexarflow, DentaMeet CTO" width="100%">
 
 <details open name="lang">
-<summary><b>🇬🇧 English</b></summary>
+<summary><b>🌐 English</b></summary>
 
 ## I'm a bit obsessed with one thing: good ideas shouldn't stay ideas.
 
@@ -45,7 +45,7 @@ I'm open to **client projects, freelance or dev roles, and conversations with pa
 </details>
 
 <details name="lang">
-<summary><b>🇨🇱 Español</b></summary>
+<summary><b>🌐 Español</b></summary>
 
 ## Tengo una idea fija: que las buenas ideas no se queden en ideas.
 
