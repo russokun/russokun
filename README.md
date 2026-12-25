@@ -13,6 +13,11 @@
 
 Full-stack developer from Viña del Mar, running [Nexarflow](https://nexarflow.tech/).
 
+### About me
+My path hasn't been a straight line: I started in Electronic Engineering at UTFSM, went all in on software with a Java full-stack bootcamp, and now study Business Engineering at PUCV.
+
+That mix is how I build: understand people, find the problem that really hurts and use technology to solve it. What drives me is connecting with purpose: bringing people, ideas and drive together to make something worthwhile.
+
 ### What I'm building
 
 #### 🦷 [DentaMeet · PacienteFácil](https://dentameet-cl.vercel.app/) &nbsp;`Co-founder & CTO` `MVP` `In development`
@@ -56,6 +61,11 @@ I'm open to **client projects, freelance or dev roles, and conversations with pa
 **Para qué.** Para crear cosas que aporten valor desde el primer uso. Junto el código con Ingeniería Comercial (PUCV) para preguntarme no solo *¿se puede construir?*, sino *¿a quién le sirve y cómo se sostiene?*
 
 Desarrollador full-stack desde Viña del Mar, al frente de [Nexarflow](https://nexarflow.tech/).
+
+### Sobre mí
+Mi camino no ha sido en línea recta: partí en Ingeniería Civil Electrónica en la UTFSM, me metí de lleno al desarrollo con un bootcamp FullStack Java y hoy estudio Ingeniería Comercial en la PUCV.
+
+Esa mezcla es mi forma de construir: entender a las personas, encontrar el problema que de verdad les duele y usar la tecnología para resolverlo. Me mueve conectar con propósito: juntar gente, ideas y ganas para crear algo que valga la pena.
 
 ### En qué estoy trabajando
 
